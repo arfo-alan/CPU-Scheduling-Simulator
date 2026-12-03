@@ -30,10 +30,15 @@ PID Arrival_Time Burst_Time Priority
 Example:
 
 P1 0 2 4
+
 P2 1 2 1
+
 P3 3 7 5
+
 P4 4 9 5
+
 P5 5 7 1
+
 P6 7 2 1
 
 Features
